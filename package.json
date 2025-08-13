@@ -1,0 +1,31 @@
+{
+  "name": "npm-i-progress",
+  "version": "1.0.2",
+  "description": "Run npm install with a real progress bar based on live fetch/extract events.",
+  "type": "module",
+  "bin": {
+    "npm-i-progress": "bin/npm-i-progress.mjs",
+    "npi": "bin/npm-i-progress.mjs"
+  },
+  "files": ["bin", "README.md"],
+  "scripts": {
+    "start": "node bin/npm-i-progress.mjs"
+  },
+  "keywords": ["npm", "install", "progress", "cli", "bar", "download"],
+  "author": "Mohammed Suhail Roushan Ali (https://github.com/Suhailroushan)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Suhailroushan/npm-i-progress.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Suhailroushan/npm-i-progress/issues"
+  },
+  "homepage": "https://github.com/Suhailroushan/npm-i-progress#readme",
+  "dependencies": {
+    "cli-progress": "^3.12.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
